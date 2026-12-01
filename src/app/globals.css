@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans-ui), system-ui, -apple-system, sans-serif;
+  --font-gujarati: var(--font-gujarati), "Noto Sans Gujarati", sans-serif;
+  --font-mono: var(--font-mono-ui), ui-monospace, monospace;
+}
+
+.font-gujarati {
+  font-family: var(--font-gujarati), "Noto Sans Gujarati", sans-serif;
+}
+
+textarea:focus,
+input:focus,
+select:focus {
+  outline: none;
+}
